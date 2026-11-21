@@ -1,0 +1,11 @@
+[
+  {
+    "id": "synthetic-001",
+    "conflicting_timestamps": true,
+    "multiple_victims": true
+  },
+  {
+    "id": "synthetic-002",
+    "note": "benign"
+  }
+]

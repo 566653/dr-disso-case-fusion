@@ -1,0 +1,30 @@
+[
+  {
+    "id": "conflicting_timestamps",
+    "field": "conflicting_timestamps",
+    "equals": true,
+    "score": 35,
+    "reason": "conflicting timestamps"
+  },
+  {
+    "id": "multiple_victims",
+    "field": "multiple_victims",
+    "equals": true,
+    "score": 45,
+    "reason": "multiple victims"
+  },
+  {
+    "id": "repeat_indicator",
+    "field": "repeat_indicator",
+    "equals": true,
+    "score": 40,
+    "reason": "repeat indicator"
+  },
+  {
+    "id": "evidence_gap",
+    "field": "evidence_gap",
+    "equals": true,
+    "score": 55,
+    "reason": "evidence gap"
+  }
+]
